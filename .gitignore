@@ -1,0 +1,15 @@
+# Credentials (never commit)
+env.json
+envx.json
+
+# Compiled binaries, archives, IDE/temp files
+*.exe
+*.zip
+*.vbw
+*.log
+*.frx
+
+# Unused legacy files
+mdTlsThunks.bas
+JsonBag.cls
+ss.png
