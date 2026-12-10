@@ -22,8 +22,8 @@ A Visual Basic 6 example showing the desktop OAuth 2.0 loopback flow and sending
 | `modCrypto.bas` | Windows RNG, SHA-256, PKCE, state nonce, and DPAPI encrypt/decrypt helpers |
 | `modHelper.bas` | Browser launcher, UTF-8/Base64/Base64URL/URL encoding, RFC 2822 dates, and file dialog |
 | `cAsyncSocket.cls` | Async WinSock wrapper by wqweto (`VbAsyncSocket`, MIT license) |
-| `JSonFast.cls` | Fast VB6 JSON parser |
-| `JSonWrite.cls` | Fast VB6 JSON writer |
+| [`JSonFast.cls`](https://github.com/Lewis-Miller/vb6-json-fast) | Fast VB6 JSON parser |
+| [`JSonWrite.cls`](https://github.com/Lewis-Miller/vb6-json-fast) | Fast VB6 JSON writer |
 | `success.html` / `failure.html` | Callback pages shown in the browser after authorization |
 | `env.example.json` | Sample OAuth config template (copy/rename your downloaded Google JSON to `env.json`) |
 
@@ -49,4 +49,3 @@ A Visual Basic 6 example showing the desktop OAuth 2.0 loopback flow and sending
 ## Credits
 
 - **VbAsyncSocket (`cAsyncSocket.cls`)** by [wqweto](https://github.com/wqweto/VbAsyncSocket) (MIT License)
-- **`JSonFast.cls` & `JSonWrite.cls`** from [myprogs11](https://github.com/Lewis-Miller)
